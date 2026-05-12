@@ -1,0 +1,7 @@
+============================================================ SESIÓN INICIADA POR USUARIO
+2026-05-11 10:35:06 | INFO    | Cliente creado vía consola: 12345
+2026-05-11 10:35:35 | WARNING | Error controlado: El correo 'juanita@com' no tiene un formato válido.
+2026-05-11 10:37:00 | WARNING | Error controlado: La identificación '123' debe ser alfanumérica y tener entre 5 y 15 caracteres.
+2026-05-11 10:38:31 | INFO    | Reserva creada: ID=E8C174B3 | Cliente=12345 | Servicio=S01 | Duracion=2.0h
+2026-05-11 10:38:49 | INFO    | Reserva confirmada: ID=E8C174B3 | Costo=$107,100.00
+2026-05-11 10:39:14 | WARNING | Error controlado: La duración de la reserva debe ser mayor a cero.
